@@ -1,0 +1,402 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0
+}
+
+body{
+    background-color: #f7fff7;
+}
+
+/* Header */
+
+header{
+    background-color: #22223b;
+    width: 100%;
+    height: 5rem;
+}
+
+/* .tbsDistrito1{
+    width: 5rem;
+} */
+
+h1{
+    color: white;
+}
+
+/* NAVBAR */
+
+#id-navbar{
+    position: sticky;
+    top: 0;
+    z-index: 10000;
+    border: 3px solid black;
+}
+
+#header-titulo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid black;
+}
+
+.p-navbar{
+    color: black;
+    font-weight: 600;
+    margin: auto;
+}
+
+/* ASIDE */
+
+.aside-h2{
+    max-width: 16ch
+}
+
+.aside-p{
+    text-align: center;
+}
+
+.container-logo-nba {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.logo {
+    width: 3.2rem;
+    height: 2.5rem;
+}
+
+.aside-container{
+    margin: 1rem;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* ACORDEON */
+
+.accordion p {
+    font-weight: 500;
+    text-align: center;
+}
+
+.accordion-button::after {
+    filter: brightness(0) invert(1);
+}
+
+
+#first-acordeon {
+    background-color: #343a40 !important;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f5f5f5
+}
+
+#second-acordeon{
+    background-color: #343a40;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f5f5f5
+}
+
+#third-acordeon{
+    background-color: #343a40 !important;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f5f5f5
+}
+
+#panelsStayOpen-collapseOne, #panelsStayOpen-collapseTwo, #panelsStayOpen-collapseThree {
+    background-color: #dee2e6;
+    border: 1px solid black;
+}
+
+.logo-abadina {
+    width: 3.5rem;
+    height: 3.5rem;
+}
+
+.container-logo-abadina {
+    display: flex;
+    gap: 1rem;
+    padding-top: 1rem;
+}
+
+.linea{
+    height: 1px;
+    background-color: #333;
+    width: 100%;
+    margin: 20px 0;
+}
+
+/* Carrusel */
+
+.carrusel-h2{
+    text-align: center;
+    margin: 1.3rem;
+    font-weight: 700;
+    border: 2px solid #000;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: cyan;
+}
+
+/* Tabla */
+
+.h2-tabla{
+    text-align: center;
+    margin: 1.3rem;
+    font-weight: 700;
+    border: 2px solid #000;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: cyan;
+}
+
+.tabla{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.tabla th, .tabla td {
+    border: 1px solid black;
+    padding: 4px;
+
+}
+
+th{
+    background-color: #212529;
+    color: #f5f5f5;
+}
+
+.negro-oscuro{
+    background-color: #212529;
+}
+
+.negro-opaco{
+    background-color: #343a40;
+}
+
+.equipo {
+    color: #168aad;
+}
+
+.manager{
+    color: #adb5bd;
+}
+
+.verde{
+    color: green;
+    font-weight: bold;    
+}
+
+.rojo{
+    color: red;
+    font-weight: bold;
+}
+
+.record{
+    color: #168aad;
+}
+
+.negro-opaco:hover{
+    background-color: #ffbd00;
+    color: #d62828;
+    cursor: pointer;
+}
+
+.negro-oscuro:hover{
+    background-color: #d62828;
+    color: #ffbd00;
+    cursor: pointer;
+}
+
+/* votaciones */
+
+.h2-votos{
+    text-align: center;
+    font-weight: 700;
+    border: 2px solid #000;
+    border-radius: 10px;
+    background-color: cyan;
+    margin: 1.3rem;
+    padding: 0.5rem;
+}
+
+.h3-votos{
+    text-align: center;
+    margin: 1.3rem;
+    font-weight: 700;
+    border: 2px solid #000;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: cyan;
+}
+
+.p-votos{
+    font-weight: 600;
+    margin: 1rem;
+    text-align: center;
+}
+
+/* media query tablet */
+@media (min-width: 760px) {
+    /* navbar */
+    .p-navbar{
+        font-size: 22px;
+        font-weight: 500;
+    }
+
+    /* ASIDE */
+    .container-logo-nba{
+        display: flex;
+        justify-content: center;
+    }
+
+    .logo{
+        width: 6rem;
+        height: 3rem;
+    }
+
+    .aside-p{
+        text-align: center;
+    }
+
+    /* ACORDION */
+    .container-logo-abadina{
+        display: flex;
+        justify-content: center;
+    }
+
+    article p {
+        text-align: center;
+    }
+
+    /* TABLA */
+    .tabla{
+        margin: auto;
+    }
+}
+
+
+/* media query pc */
+@media (min-width: 1200px) {
+    /* NAVBAR */
+    .navbar-nav{
+        display: flex;
+        gap: 6rem;
+        font-weight: 500;
+    }
+
+    .p-navbar {
+        padding-right: 2rem;
+        font-size: 22px;
+    }
+
+    /* aside */
+    .container-logo-nba{
+        display: flex;
+        justify-content: center;
+    }
+
+    .logo{
+        width: 6rem;
+        height: 4rem;
+    }
+
+    .aside-p{
+        text-align: center;
+        max-width: 126ch;
+        margin: auto;
+        margin-bottom: 1.2rem;
+    }
+
+    .container-logo-abadina {
+        display: flex;
+        justify-content: center;
+    }
+
+    .accordion-body p {
+        text-align: center;
+        max-width: 120ch;
+        margin: auto;
+    }
+
+    /* Carrusel */
+    .carrusel-h2{
+        max-width: 60%;
+        margin: auto;
+        margin-bottom: 1.5rem;
+    }
+
+    #carouselExampleInterval img {
+        /* height: 500px;
+        object-fit: contain; */
+        max-width: 500px;
+        margin: auto;
+        margin-bottom: 1.5rem;
+    }
+
+    .carousel-control-prev-icon {
+        filter: invert(100%);
+        width: rem;
+    }
+
+    .carousel-control-next-icon {
+        filter: invert(100%);
+    }
+
+    /* Tabla */
+
+    .tabla{
+        margin: auto;
+        width: 35rem;        
+    }
+
+    .p-votos{
+        text-align: center;
+        max-width: 120ch;
+        margin: auto;
+        margin-bottom: 1.2rem;
+    }
+
+    .h3-votos{
+        max-width: 60%;
+        margin: auto;
+        margin-bottom: 1.2rem;
+    }
+
+    .h2-tabla{
+        max-width: 60%;
+        margin: auto;
+        margin-bottom: 1.2rem;
+    }
+
+    .h2-votos{
+        max-width: 60%;
+        margin: auto;
+        margin-bottom: 1.2rem;
+        margin-top: 1.2rem;
+    }
+
+    /* HOVER */
+    .nav-item:hover{
+        background-color: cyan;
+    }
+
+    .table-striped:hover{
+        cursor: pointer;
+    }
+
+    /* footer */
+    footer a:hover{
+        background-color: #d62828;
+    }
+
+}
